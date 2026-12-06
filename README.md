@@ -8,6 +8,8 @@ The circuit takes two 4-bit binary numbers as inputs, adds them together, and co
 
 The entire process is implemented using combinational logic, without any microcontroller or programmable device.
 
+<img width="900" height="713" alt="dyb-img01" src="https://github.com/user-attachments/assets/fe4826bb-ed0b-4a93-99a9-d9d9e0bf73cd" />
+
 ## How It Works
 
 The circuit is divided into two main stages:
